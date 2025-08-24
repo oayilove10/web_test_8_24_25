@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-23T09:11:05.780620" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot" source="D:\robot">
+<suite id="s1-s1" name="Login Demo" source="D:\robot\login_demo">
+<suite id="s1-s1-s1" name="1Day" source="D:\robot\login_demo\1Day.robot">
+<test id="s1-s1-s1-t1" name="TEST 1" line="36">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.102433" level="INFO">USERNAME= WASAN</msg>
+<arg>USERNAME= ${USERNAME}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.101533" elapsed="0.001924"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.105014" level="INFO">PASSWORD = PASSWORD</msg>
+<arg>PASSWORD = ${PASSWORD}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.104128" elapsed="0.002240"/>
+</kw>
+<tag>TEST1</tag>
+<status status="PASS" start="2025-08-23T09:11:06.094007" elapsed="0.013399"/>
+</test>
+<test id="s1-s1-s1-t2" name="TC 1" line="41">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.121394" level="INFO">first name: 
+ Kachain</msg>
+<arg>first name: ${\n} ${firstname}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.120640" elapsed="0.003671"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.126049" level="INFO">${nickname} = Chain</msg>
+<var>${nickname}</var>
+<arg>Chain</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.125155" elapsed="0.001192"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.127531" level="INFO">D:\robot\login_demo</msg>
+<arg>D:\\robot\\login_demo</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.126922" elapsed="0.003176"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.132540" level="INFO">Run browser: Chrome</msg>
+<arg>Run browser: ${browser}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.131785" elapsed="0.001472"/>
+</kw>
+<doc>*Owner: Kachain*
+_เทสเคสที่ 1 แสดงข้อมูล_
+_1.เปิดเวป._</doc>
+<tag>tc1</tag>
+<status status="PASS" start="2025-08-23T09:11:06.114491" elapsed="0.019484"/>
+</test>
+<test id="s1-s1-s1-t3" name="TC 2" line="51">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.149639" level="INFO">Animal: Dog</msg>
+<arg>Animal: ${amanls}[1]</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.148951" elapsed="0.001322"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.152092" level="INFO">@{colors} = [ red | yellow | green ]</msg>
+<var>@{colors}</var>
+<arg>red</arg>
+<arg>yellow</arg>
+<arg>green</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.150855" elapsed="0.002007"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.154229" level="INFO">green</msg>
+<arg>${colors}[2]</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.153444" elapsed="0.001805"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${colors}</arg>
+<arg>blue</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.156859" elapsed="0.000723"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.158330" level="INFO">['red', 'yellow', 'green', 'blue']</msg>
+<arg>${colors}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.157951" elapsed="0.001304"/>
+</kw>
+<tag>tc2</tag>
+<status status="PASS" start="2025-08-23T09:11:06.141067" elapsed="0.019203"/>
+</test>
+<test id="s1-s1-s1-t4" name="TC 3" line="59">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.214149" level="INFO">profile Chain</msg>
+<arg>profile ${profile}[nickname]</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.213438" elapsed="0.001497"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.217308" level="INFO">profile Kachai</msg>
+<arg>profile ${profile.firstname}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.215634" elapsed="0.002154"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.220030" level="INFO">Profile Chain</msg>
+<arg>Profile ${profile["nickname"]}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.218440" elapsed="0.002329"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.222538" level="INFO">${user} = {'name': 'MJ', 'age': '32'}</msg>
+<var>${user}</var>
+<arg>name=MJ</arg>
+<arg>age=32</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.221349" elapsed="0.001865"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.226064" level="INFO">MJ</msg>
+<arg>${user.name}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.224085" elapsed="0.002683"/>
+</kw>
+<tag>tc3</tag>
+<status status="PASS" start="2025-08-23T09:11:06.205181" elapsed="0.022422"/>
+</test>
+<test id="s1-s1-s1-t5" name="TC 4" line="67">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.241344" level="INFO">${json_user} = {'name': 'Alice', 'age': 30, 'roles': ['admin', 'editor']}</msg>
+<var>${json_user}</var>
+<arg>json.loads('${user}')</arg>
+<arg>json</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.240313" elapsed="0.001588"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.243987" level="INFO">Alice</msg>
+<arg>${json_user["name"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.242592" elapsed="0.007499"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.251569" level="INFO">30</msg>
+<arg>${json_user["age"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.250635" elapsed="0.001561"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.254002" level="INFO">['admin', 'editor']</msg>
+<arg>${json_user["roles"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.252878" elapsed="0.001824"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.258947" level="INFO">editor</msg>
+<arg>${json_user["roles"][1]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.256944" elapsed="0.002825"/>
+</kw>
+<tag>tc4</tag>
+<status status="PASS" start="2025-08-23T09:11:06.233630" elapsed="0.026836"/>
+</test>
+<test id="s1-s1-s1-t6" name="TC 5" line="75">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.285042" level="INFO">Data1</msg>
+<arg>${value1}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.284342" elapsed="0.001436"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.287397" level="INFO">-value1 -value2 -value3</msg>
+<arg>${list_value}</arg>
+<arg>console=Ture</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.286578" elapsed="0.001273"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.290802" level="INFO">{'key1': 'value3'}</msg>
+<arg>${dict_var}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.289931" elapsed="0.001544"/>
+</kw>
+<tag>tc5</tag>
+<status status="PASS" start="2025-08-23T09:11:06.279762" elapsed="0.012338"/>
+</test>
+<test id="s1-s1-s1-t7" name="TC6 log Message" line="82">
+<kw name="Log Message">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.304442" level="INFO">Kachain</msg>
+<arg>${firstname}</arg>
+<arg>console= True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.303839" elapsed="0.002154"/>
+</kw>
+<status status="PASS" start="2025-08-23T09:11:06.303137" elapsed="0.003811"/>
+</kw>
+<kw name="Log Message With Argument">
+<msg time="2025-08-23T09:11:06.308065" level="FAIL">Keyword with same name defined multiple times.</msg>
+<arg>name=Tong</arg>
+<status status="FAIL" start="2025-08-23T09:11:06.307748" elapsed="0.025780">Keyword with same name defined multiple times.</status>
+</kw>
+<kw name="Log Message With Argument">
+<msg time="2025-08-23T09:11:06.335373" level="FAIL">Keyword with same name defined multiple times.</msg>
+<status status="FAIL" start="2025-08-23T09:11:06.334803" elapsed="0.007739">Keyword with same name defined multiple times.</status>
+</kw>
+<kw name="Log Sum With Argument">
+<arg>a=80</arg>
+<arg>ex=-</arg>
+<arg>b=20</arg>
+<status status="NOT RUN" start="2025-08-23T09:11:06.343225" elapsed="0.000491"/>
+</kw>
+<kw name="Log Sum With Argument">
+<arg>a=20</arg>
+<arg>ex=+</arg>
+<arg>b=20</arg>
+<status status="NOT RUN" start="2025-08-23T09:11:06.344391" elapsed="0.000560"/>
+</kw>
+<kw name="Log Sum With Argument">
+<arg>a=5</arg>
+<arg>ex=*</arg>
+<arg>b=5</arg>
+<status status="NOT RUN" start="2025-08-23T09:11:06.345536" elapsed="0.000304"/>
+</kw>
+<tag>TC6</tag>
+<status status="FAIL" start="2025-08-23T09:11:06.298370" elapsed="0.047971">Several failures occurred:
+
+1) Keyword with same name defined multiple times.
+
+2) Keyword with same name defined multiple times.</status>
+</test>
+<test id="s1-s1-s1-t8" name="TC7 log Message" line="91">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-23T09:11:06.398857" level="INFO">message</msg>
+<arg>message</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-23T09:11:06.398325" elapsed="0.000929"/>
+</kw>
+<kw name="Log Message With Argument">
+<msg time="2025-08-23T09:11:06.400167" level="FAIL">Keyword with same name defined multiple times.</msg>
+<arg>name= Hello, Robot Framwork</arg>
+<status status="FAIL" start="2025-08-23T09:11:06.399894" elapsed="0.005332">Keyword with same name defined multiple times.</status>
+</kw>
+<tag>TC7</tag>
+<status status="FAIL" start="2025-08-23T09:11:06.379403" elapsed="0.027967">Keyword with same name defined multiple times.</status>
+</test>
+<status status="FAIL" start="2025-08-23T09:11:06.058802" elapsed="0.357636"/>
+</suite>
+<status status="FAIL" start="2025-08-23T09:11:06.051256" elapsed="0.372758"/>
+</suite>
+<status status="FAIL" start="2025-08-23T09:11:05.877803" elapsed="0.554911"/>
+</suite>
+<statistics>
+<total>
+<stat pass="6" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">tc1</stat>
+<stat pass="1" fail="0" skip="0">tc2</stat>
+<stat pass="1" fail="0" skip="0">tc3</stat>
+<stat pass="1" fail="0" skip="0">tc4</stat>
+<stat pass="1" fail="0" skip="0">tc5</stat>
+<stat pass="0" fail="1" skip="0">TC6</stat>
+<stat pass="0" fail="1" skip="0">TC7</stat>
+<stat pass="1" fail="0" skip="0">TEST1</stat>
+</tag>
+<suite>
+<stat name="Robot" id="s1" pass="6" fail="2" skip="0">Robot</stat>
+<stat name="Login Demo" id="s1-s1" pass="6" fail="2" skip="0">Robot.Login Demo</stat>
+<stat name="1Day" id="s1-s1-s1" pass="6" fail="2" skip="0">Robot.Login Demo.1Day</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-23T09:11:05.764478" level="ERROR">Error in file 'D:\robot\login_demo\1Day.robot' on line 22: Creating keyword 'log Message with Argument' failed: Keyword with same name defined multiple times.</msg>
+</errors>
+</robot>

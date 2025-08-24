@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-22T15:52:19.103646" rpa="false" schemaversion="5">
+<suite id="s1" name="1Day" source="D:\robot\login_demo\1Day.robot">
+<test id="s1-t1" name="TC7 log Message" line="91">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T15:52:19.178052" level="INFO">message</msg>
+<arg>message</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T15:52:19.177869" elapsed="0.000265"/>
+</kw>
+<kw name="Log Message With Argument">
+<msg time="2025-08-22T15:52:19.178702" level="FAIL">Keyword with same name defined multiple times.</msg>
+<arg>name= Hello, Robot Framwork</arg>
+<status status="FAIL" start="2025-08-22T15:52:19.178631" elapsed="0.000162">Keyword with same name defined multiple times.</status>
+</kw>
+<tag>TC7</tag>
+<status status="FAIL" start="2025-08-22T15:52:19.176473" elapsed="0.002883">Keyword with same name defined multiple times.</status>
+</test>
+<status status="FAIL" start="2025-08-22T15:52:19.106804" elapsed="0.074428"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">TC7</stat>
+</tag>
+<suite>
+<stat name="1Day" id="s1" pass="0" fail="1" skip="0">1Day</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-22T15:52:19.093950" level="ERROR">Error in file 'D:\robot\login_demo\1Day.robot' on line 22: Creating keyword 'log Message with Argument' failed: Keyword with same name defined multiple times.</msg>
+</errors>
+</robot>

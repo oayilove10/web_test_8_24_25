@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-23T13:08:09.059078" rpa="false" schemaversion="5">
+<suite id="s1" name="Pagd Load Effects" source="D:\robot\login_demo\pagd_load_effects.robot">
+<test id="s1-t1" name="TC1" line="15">
+<kw name="Open Browser" owner="Browser">
+<msg time="2025-08-23T13:08:09.428145" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+<msg time="2025-08-23T13:08:09.429814" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "D:\\robot\\login_demo\\result\\browser\\traces\\temp\\232516d3-66e6-43f7-a16b-d251a02b73c2"}</msg>
+<msg time="2025-08-23T13:08:09.467060" level="INFO">Starting Browser process C:\Users\Tong\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:56316</msg>
+<msg time="2025-08-23T13:08:11.510365" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"D:\\robot\\login_demo\\result\\browser\\traces\\temp\\232516d3-66e6-43f7-a16b-d251a02b73c2"}</msg>
+<msg time="2025-08-23T13:08:11.512923" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": true,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2025-08-23T13:08:11.590431" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-23T13:08:11.590587" level="INFO">{'acceptDownloads': True, 'bypassCSP': True, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<msg time="2025-08-23T13:08:12.167618" level="INFO">Successfully initialized new page object and opened url: about:blank</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Opens a new browser instance. Use this keyword for quick experiments or debugging sessions.</doc>
+<status status="PASS" start="2025-08-23T13:08:09.427055" elapsed="2.740941"/>
+</kw>
+<msg time="2025-08-23T13:08:12.220191" level="INFO">Switching context to context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e in CURRENT</msg>
+<msg time="2025-08-23T13:08:12.245559" level="INFO">Successfully changed active context: context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e</msg>
+<msg time="2025-08-23T13:08:12.352326" level="INFO">Successfully closed Context</msg>
+<tag>tc1</tag>
+<status status="PASS" start="2025-08-23T13:08:09.425057" elapsed="2.744201"/>
+</test>
+<status status="PASS" start="2025-08-23T13:08:09.061747" elapsed="3.327055"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">tc1</stat>
+</tag>
+<suite>
+<stat name="Pagd Load Effects" id="s1" pass="1" fail="0" skip="0">Pagd Load Effects</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-23T13:08:09.428145" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+</errors>
+</robot>

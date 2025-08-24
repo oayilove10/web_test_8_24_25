@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-23T16:02:20.538390" rpa="false" schemaversion="5">
+<suite id="s1" name="Pagd Load Effects" source="D:\robot\login_demo\pagd_load_effects.robot">
+<test id="s1-t1" name="Test" line="96">
+<kw name="Open Web Browser">
+<kw name="Set Browser Timeout" owner="Browser">
+<msg time="2025-08-23T16:02:20.933857" level="INFO">Starting Browser process C:\Users\Tong\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:63946</msg>
+<arg>30s</arg>
+<tag>Config</tag>
+<tag>Setter</tag>
+<doc>Sets the timeout used by most input and getter keywords.</doc>
+<status status="PASS" start="2025-08-23T16:02:20.901401" elapsed="1.665810"/>
+</kw>
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-23T16:02:22.568458" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "D:\\robot\\login_demo\\load_effect\\browser\\traces\\temp\\5a989850-1c28-44da-9b1c-977ea29d5389"}</msg>
+<msg time="2025-08-23T16:02:22.904580" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"D:\\robot\\login_demo\\load_effect\\browser\\traces\\temp\\5a989850-1c28-44da-9b1c-977ea29d5389"}</msg>
+<arg>${Browser}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-08-23T16:02:22.567473" elapsed="0.337400"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2025-08-23T16:02:22.909183" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": true,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "height": 768,
+    "width": 1200
+  }
+}</msg>
+<msg time="2025-08-23T16:02:22.966069" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-23T16:02:22.966219" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': True, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 768, 'width': 1200}}</msg>
+<arg>viewport={"width": 1200, "height": 768 }</arg>
+<arg>ignoreHTTPSErrors=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2025-08-23T16:02:22.905237" elapsed="0.061153"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-08-23T16:02:26.175788" level="INFO">Successfully initialized new page object and opened url: https://tympanus.net/Development/PageLoadingEffects/index6.html</msg>
+<arg>${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-08-23T16:02:22.966779" elapsed="3.209527"/>
+</kw>
+<status status="PASS" start="2025-08-23T16:02:20.900028" elapsed="5.276646"/>
+</kw>
+<kw name="For Loop Click Effects">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:26.184589" level="INFO">Clicks the element '//a[contains(@href, 'index')][1]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:26.183040" elapsed="0.468479"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:26.653165" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:26.652061" elapsed="0.084584"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:29.202151" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:26.736958" elapsed="2.465494"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:29.204037" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:29.202880" elapsed="0.072970"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2025-08-23T16:02:26.181779" elapsed="3.094365"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:29.279112" level="INFO">Clicks the element '//a[contains(@href, 'index')][2]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:29.277449" elapsed="2.977145"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:32.256588" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:32.255793" elapsed="0.069523"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:34.730746" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:32.325559" elapsed="2.405525"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:34.732922" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:34.731601" elapsed="0.029910"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2025-08-23T16:02:29.276840" elapsed="5.484824"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:34.764329" level="INFO">Clicks the element '//a[contains(@href, 'index')][3]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:34.763038" elapsed="3.097105"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:37.861979" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:37.860579" elapsed="0.083493"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:40.364638" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:37.944439" elapsed="2.420382"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:40.365905" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:40.365228" elapsed="0.050472"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2025-08-23T16:02:34.762432" elapsed="5.653384"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:40.416891" level="INFO">Clicks the element '//a[contains(@href, 'index')][4]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:40.416290" elapsed="3.669764"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:44.087576" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:44.086301" elapsed="0.077776"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:46.536167" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:44.164458" elapsed="2.371883"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:46.537181" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:46.536549" elapsed="0.034464"/>
+</kw>
+<var name="${i}">4</var>
+<status status="PASS" start="2025-08-23T16:02:40.416006" elapsed="6.155159"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:46.573302" level="INFO">Clicks the element '//a[contains(@href, 'index')][5]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:46.571836" elapsed="3.161737"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:49.736112" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:49.734712" elapsed="0.063581"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:52.223285" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:49.798534" elapsed="2.425161"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:52.225642" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:52.224145" elapsed="0.035562"/>
+</kw>
+<var name="${i}">5</var>
+<status status="PASS" start="2025-08-23T16:02:46.571420" elapsed="5.688452"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:52.261269" level="INFO">Clicks the element '//a[contains(@href, 'index')][6]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:52.260416" elapsed="2.583157"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:54.845333" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:54.843898" elapsed="0.064987"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:02:57.307585" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:02:54.909275" elapsed="2.398735"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:57.308879" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:57.308246" elapsed="0.135384"/>
+</kw>
+<var name="${i}">6</var>
+<status status="PASS" start="2025-08-23T16:02:52.260140" elapsed="5.183769"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:02:57.445571" level="INFO">Clicks the element '//a[contains(@href, 'index')][7]'.</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:02:57.444641" elapsed="10.511407"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:03:07.957985" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:03:07.956398" elapsed="0.082981"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T16:03:10.450597" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T16:03:08.039669" elapsed="2.411105"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:03:10.451641" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T16:03:10.451003" elapsed="0.273258"/>
+</kw>
+<var name="${i}">7</var>
+<status status="PASS" start="2025-08-23T16:02:57.444241" elapsed="13.280153"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T16:03:10.726674" level="INFO">Clicks the element '//a[contains(@href, 'index')][8]'.</msg>
+<msg time="2025-08-23T16:03:45.562299" level="WARN">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+</msg>
+<msg time="2025-08-23T16:03:45.659215" level="INFO">See also file:///D:/robot/login_demo/load_effect/playwright-log.txt for additional details.</msg>
+<msg time="2025-08-23T16:03:45.664117" level="FAIL">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</msg>
+<arg>//a[contains(@href, 'index')][${i}]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="FAIL" start="2025-08-23T16:03:10.725135" elapsed="34.964052">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</status>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2025-08-23T16:03:45.692687" elapsed="0.001153"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message=ฉันไม่ปุ่ม Go back</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2025-08-23T16:03:45.694474" elapsed="0.000536"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2025-08-23T16:03:45.695542" elapsed="0.000327"/>
+</kw>
+<var name="${i}">8</var>
+<status status="FAIL" start="2025-08-23T16:03:10.724653" elapsed="34.972536">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</status>
+</iter>
+<var>${i}</var>
+<value>1</value>
+<value>14</value>
+<status status="FAIL" start="2025-08-23T16:02:26.179368" elapsed="79.518179">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</status>
+</for>
+<status status="FAIL" start="2025-08-23T16:02:26.177836" elapsed="79.520580">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</status>
+</kw>
+<msg time="2025-08-23T16:03:45.753968" level="INFO">Switching context to context=82de10ba-8bb6-4d16-acb0-a36b1400f15b in CURRENT</msg>
+<msg time="2025-08-23T16:03:45.767467" level="INFO">Successfully changed active context: context=82de10ba-8bb6-4d16-acb0-a36b1400f15b</msg>
+<msg time="2025-08-23T16:03:45.787459" level="INFO">Successfully closed Context</msg>
+<tag>Test5</tag>
+<status status="FAIL" start="2025-08-23T16:02:20.898958" elapsed="84.821593">TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[contains(@href, \'index\')][8]')
+    - locator resolved to &lt;a href="index8.html"&gt;Parallelogram&lt;/a&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    4 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - &lt;div id="loader" class="pageload-overlay show" data-closing="M 0,60 80,60 80,20 0,0 0,60;M 0,60 80,60 80,20 0,40 0,60;m 0,60 80,0 0,0 -80,0" data-opening="M 0,60 80,60 80,50 0,40 0,60;M 0,60 80,60 80,25 0,40 0,60;M 0,60 80,60 80,25 0,10 0,60;M 0,60 80,60 80,0 0,0 0,60"&gt;…&lt;/div&gt; intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+</status>
+</test>
+<status status="FAIL" start="2025-08-23T16:02:20.541583" elapsed="85.258013"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">Test5</stat>
+</tag>
+<suite>
+<stat name="Pagd Load Effects" id="s1" pass="0" fail="1" skip="0">Pagd Load Effects</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-23T16:03:45.562299" level="WARN">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+</msg>
+</errors>
+</robot>

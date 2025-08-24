@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-24T11:43:40.368481" rpa="false" schemaversion="5">
+<suite id="s1" name="Day3" source="D:\robot\login_demo\day3.robot">
+<kw name="Open Web Browser" owner="demo_qa_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-24T11:43:40.706683" level="INFO">{"browser": "firefox", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "D:\\robot\\login_demo\\demo\\browser\\traces\\temp\\1ae352b1-e972-41a1-a226-b208cdc8cbc5"}</msg>
+<msg time="2025-08-24T11:43:40.742622" level="INFO">Starting Browser process C:\Users\Tong\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:58546</msg>
+<msg time="2025-08-24T11:43:43.271004" level="INFO">Successfully created browser with options: {"browser":"firefox","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"D:\\robot\\login_demo\\demo\\browser\\traces\\temp\\1ae352b1-e972-41a1-a226-b208cdc8cbc5"}</msg>
+<arg>${browser}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-08-24T11:43:40.705643" elapsed="2.565687"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2025-08-24T11:43:43.276142" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": true,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "height": 768,
+    "width": 1200
+  }
+}</msg>
+<msg time="2025-08-24T11:43:43.493033" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-24T11:43:43.493182" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': True, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 768, 'width': 1200}}</msg>
+<arg>viewport={"width":1200 , "height": 768}</arg>
+<arg>ignoreHTTPSErrors=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2025-08-24T11:43:43.271806" elapsed="0.221574"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-08-24T11:43:51.944406" level="INFO">Successfully initialized new page object and opened url: https://demoqa.com/text-box</msg>
+<arg>url=${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-08-24T11:43:43.493813" elapsed="8.450942"/>
+</kw>
+<status status="PASS" start="2025-08-24T11:43:40.704410" elapsed="11.240557"/>
+</kw>
+<test id="s1-t1" name="TC8_Slider" line="64">
+<kw name="Go To" owner="Browser">
+<msg time="2025-08-24T11:43:53.753539" level="INFO">Successfully opened URL https://demoqa.com/slider</msg>
+<arg>https://demoqa.com/slider</arg>
+<arg>wait_until=load</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2025-08-24T11:43:52.094467" elapsed="1.659539"/>
+</kw>
+<kw name="Get BoundingBox" owner="Browser">
+<msg time="2025-08-24T11:43:53.911459" level="INFO">${box} = {'x': 321, 'y': 273, 'width': 411, 'height': 38}</msg>
+<var>${box}</var>
+<arg>input[type="range"]</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Gets elements size and location as an object ``{x: float, y: float, width: float, height: float}``.</doc>
+<status status="PASS" start="2025-08-24T11:43:53.758563" elapsed="0.152992"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-24T11:43:53.913882" level="INFO">${width} = 411</msg>
+<var>${width}</var>
+<arg>${box['width']}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-24T11:43:53.912394" elapsed="0.001577"/>
+</kw>
+<kw name="Drag And Drop Relative To" owner="Browser">
+<msg time="2025-08-24T11:43:53.964352" level="INFO">Moving mouse to x: 526.5, y: 292.0 coordinates.</msg>
+<msg time="2025-08-24T11:43:54.068891" level="INFO">Moving mouse to x: 115.5, y: 292.0 coordinates.</msg>
+<msg time="2025-08-24T11:43:54.599672" level="INFO">No coordinates where set. Action appears at current position.</msg>
+<arg>input[type="range"]</arg>
+<arg>-${width}</arg>
+<arg>0</arg>
+<arg>steps=20</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Executes a Drag&amp;Drop operation from the element selected by ``selector_from``
+to coordinates relative to the center of that element.</doc>
+<status status="PASS" start="2025-08-24T11:43:53.916205" elapsed="0.706412"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2025-08-24T11:43:54.845418" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-08-24T11:43:54.625247" elapsed="0.220533"/>
+</kw>
+<kw name="Drag And Drop Relative To" owner="Browser">
+<msg time="2025-08-24T11:43:54.977495" level="INFO">Moving mouse to x: 526.5, y: 542.0 coordinates.</msg>
+<msg time="2025-08-24T11:43:55.044201" level="INFO">Moving mouse to x: 937.5, y: 542.0 coordinates.</msg>
+<msg time="2025-08-24T11:43:57.203000" level="INFO">No coordinates where set. Action appears at current position.</msg>
+<arg>css=input[type="range"]</arg>
+<arg>${width}</arg>
+<arg>0</arg>
+<arg>steps=20</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Executes a Drag&amp;Drop operation from the element selected by ``selector_from``
+to coordinates relative to the center of that element.</doc>
+<status status="PASS" start="2025-08-24T11:43:54.846358" elapsed="2.371690"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2025-08-24T11:43:57.792083" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-2.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-2.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-08-24T11:43:57.219129" elapsed="0.573423"/>
+</kw>
+<tag>tc8</tag>
+<status status="PASS" start="2025-08-24T11:43:51.945138" elapsed="5.849593"/>
+</test>
+<status status="PASS" start="2025-08-24T11:43:40.370905" elapsed="17.449074"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">tc8</stat>
+</tag>
+<suite>
+<stat name="Day3" id="s1" pass="1" fail="0" skip="0">Day3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

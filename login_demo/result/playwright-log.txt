@@ -1,0 +1,37 @@
+{"level":30,"time":"2025-08-23T06:08:10.749Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Listening on 127.0.0.1:56316"}
+(node:8108) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-08-23T06:08:11.176Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-08-23T06:08:11.506Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-08-23T06:08:11.508Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-08-23T06:08:11.507Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-08-23T06:08:11.517Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-08-23T06:08:11.518Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2025-08-23T06:08:11.518Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@913b7fa34019e7db663f84bdf420534e\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=8446fa41-5ad5-48e6-978e-8b8b7ec188e8\"}"}
+{"level":30,"time":"2025-08-23T06:08:11.518Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Trace file: "}
+{"level":30,"time":"2025-08-23T06:08:11.586Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Setting default timeout for context context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e to 10000"}
+{"level":30,"time":"2025-08-23T06:08:11.587Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method newContext"}
+{"level":30,"time":"2025-08-23T06:08:11.587Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Changed active context: context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e"}
+{"level":30,"time":"2025-08-23T06:08:11.595Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-08-23T06:08:11.595Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@913b7fa34019e7db663f84bdf420534e\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@4d2fda7de8fd7e34ff10ad4f74d15b6d\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=8446fa41-5ad5-48e6-978e-8b8b7ec188e8\"}"}
+{"level":30,"time":"2025-08-23T06:08:12.101Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Video path: undefined"}
+{"level":30,"time":"2025-08-23T06:08:12.101Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Changed active page"}
+{"level":30,"time":"2025-08-23T06:08:12.157Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method newPage"}
+{"level":30,"time":"2025-08-23T06:08:12.182Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.198Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.203Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.206Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.212Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.215Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.224Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.230Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.237Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Changed active context: context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e"}
+{"level":30,"time":"2025-08-23T06:08:12.237Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Changing current active page: page=20d9cc19-4f98-42f8-8d3b-8b882147eb05"}
+{"level":30,"time":"2025-08-23T06:08:12.237Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Changed active page"}
+{"level":30,"time":"2025-08-23T06:08:12.246Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-08-23T06:08:12.273Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Removed page=be4e0f2f-bb9f-4a43-ae26-58053c4c032c from context=b00ea2bd-aa09-4ef8-a175-e5b7b990738e page stack"}
+{"level":30,"time":"2025-08-23T06:08:12.350Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-08-23T06:08:12.399Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.399Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-23T06:08:12.525Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-23T06:08:12.806Z","pid":8108,"hostname":"DESKTOP-4HKV2MG","msg":"End of node method closeAllBrowsers"}
